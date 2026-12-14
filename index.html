@@ -756,8 +756,11 @@
   }
   .site-links a:focus-visible,.site-links a:hover{color:var(--yellow)}
   @media (max-width:559px){
-    .site-links{display:flex}
-    .site-links a:nth-child(2),.site-links a:nth-child(3){display:none}
+    .site-nav{flex-wrap:wrap;gap:4px 0}
+    .site-brand{width:100%;white-space:nowrap}
+    .site-links{display:flex;width:100%;justify-content:space-between;gap:8px}
+    .site-links a{white-space:nowrap;font-size:12px}
+    .site-links a:nth-child(2),.site-links a:nth-child(3),.site-links a[href="group.html"]{display:none}
     .site-links a:first-child{display:block;padding:0 9px;border:1px solid rgba(245,229,120,.88);border-radius:999px;color:var(--yellow);font-size:12px}
     .site-links a:last-child{padding:0 9px;border:1px solid rgba(255,255,255,.62);border-radius:999px;font-size:12px}
   }
@@ -1146,11 +1149,11 @@
   <a class="site-brand" href="./">PLAY WORK GROW</a>
   <div class="site-links">
     <a href="#weekly">무료 모임</a>
-    <a href="space/">공간대관·행사</a>
     <a href="#people">놀일은</a>
     <a href="#contact">공간·오시는 길</a>
     <a href="program/">가을 프로그램</a>
     <a href="group.html">단체 대관 문의</a>
+    <a href="space/">공간대관·행사</a>
   </div>
 </nav>
 
